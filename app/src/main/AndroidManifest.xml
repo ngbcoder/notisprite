@@ -30,6 +30,12 @@
             </intent-filter>
         </activity>
 
+        <!-- M1 debug screen: renders every bundled sprite at 1x/4x on black. -->
+        <activity
+            android:name=".ui.SpritePreviewActivity"
+            android:exported="false"
+            android:label="@string/sprite_preview_title" />
+
         <!--
             The design doc used android:exported="true"; false is correct here:
             the system binds this service with BIND_NOTIFICATION_LISTENER_SERVICE

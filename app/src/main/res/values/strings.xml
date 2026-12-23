@@ -16,5 +16,14 @@
     <string name="grant_notification_access">Grant notification access</string>
     <string name="grant_overlay">Grant overlay access</string>
 
+    <string name="section_debug">Debug</string>
+    <string name="open_sprite_preview">Sprite preview (1x / 4x)</string>
+    <string name="sprite_preview_title">Sprite preview</string>
+    <string name="sprite_preview_note">Every bundled sprite at native 1x and nearest-neighbour 4x on true black.</string>
+    <string name="sprite_preview_empty">No sprites found in assets/sprites/.</string>
+    <string name="sprite_preview_entry">%1$s · %2$d×%3$d</string>
+    <string name="sprite_preview_1x">1x</string>
+    <string name="sprite_preview_4x">4x</string>
+
     <string name="m0_build_note">Scaffolding build · M0\nOverlay, sprite engine and protections land in later milestones.</string>
 </resources>

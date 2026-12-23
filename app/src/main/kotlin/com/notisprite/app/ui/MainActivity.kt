@@ -30,6 +30,9 @@ class MainActivity : AppCompatActivity() {
         binding.overlayRow.grant.setOnClickListener {
             openOverlaySettings()
         }
+        binding.spritePreviewButton.setOnClickListener {
+            startActivity(Intent(this, SpritePreviewActivity::class.java))
+        }
     }
 
     override fun onResume() {

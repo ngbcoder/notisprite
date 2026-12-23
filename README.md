@@ -5,7 +5,7 @@ technical design and [todo.md](./todo.md) for the milestone plan.
 
 ## Status
 
-M0 is complete. The app builds, launches, and shows the state of the two
+M4 is complete. The app builds, launches, and shows the state of the two
 system permissions it needs (notification access and overlay access). Overlay
 rendering, the sprite engine, and the protections arrive in later milestones.
 
